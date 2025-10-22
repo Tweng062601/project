@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+    href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+    </head>
+</head>
+<style>
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background: linear-gradient(45deg, #0ff0ff, #ff00ff, #0ff0ff);
+    padding: 0;
+    height: 100vh;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0;
+}
+nav img{
+    height: 100px;
+}
+.link{
+    display: flex;
+}
+.link-1 a{
+    text-decoration: none;
+    text-transform: uppercase;
+    color: white;
+    margin-right: 30px;
+    font-size: 2vh;
+}
+.link-1 a:hover{
+    color: #ff00ff;
+}
+.link-2 a{
+    text-decoration: none;
+    font-size: 2vh;
+    padding: 6px 12px;
+    text-transform: uppercase;
+    border-radius: 30px;
+
+}
+.btn-1{
+    background-color: #ff00ff;
+    color: white;
+}
+.btn-1:hover{
+    background-color: white;
+    color: #ff00ff;
+}
+.btn-2{
+    background-color: white;
+    color: #ff00ff;
+    margin-right: 30px;
+    
+}
+.btn-2:hover {
+    color: white;
+    background-color: #ff00ff;
+}
+
+.home{
+    padding: 80px;
+}
+.home h1{
+    color: #0ff0ff;
+    text-transform: uppercase;
+    text-align: start;
+    font-size: 4vh;
+}
+.home-body{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 3px solid white;
+    border-radius: 30px;
+    padding: 80px;
+}
+.home img{
+    height: 600px;
+    border-radius: 50%;
+}
+.home-text{
+    text-transform: capitalize;
+}
+.home h2{
+    font-size: 3.5vh;
+    color: white;
+    text-transform: uppercase;
+}
+.home h3{
+    font-size: 2.5vh;
+    color: #0ff0ff;
+    margin-top: 30px;
+}
+.home p{
+    font-size: 2vh;
+    color: white;
+    margin-top: 30px;
+}
+.my-social a{
+    color: #ff00ff;
+    background-color: white;
+    font-size: 3vh;
+    padding: 4px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+.my-social a:hover{
+    color: #0ff0ff;
+    background-color: #ff00ff;
+}
+
+</style>
+<body>
+    <nav class="nav-link">
+        <img src="logo.png" alt="">
+        <div class="link">
+        <div class="link-1">
+        <a href="#home">home</a>
+        <a href="#about">about</a>
+        <a href="#skills">skills</a>
+        <a href="#project">project</a>
+        <a href="#testi">Testimonials</a>
+        </div>
+        <div class="link-2">
+            <a href="#" class="btn-1">login</a>
+            <a href="#" class="btn-2" >sign up</a> 
+        </div>
+        </div>
+        
+    </nav>
+
+    <section class="home" id="home">
+        <h1>Home</h1>
+        <div class="home-body">
+            <img src="portrait.jpg" alt="Emi Zafe">
+        <div class="home-text">
+            
+            <h2>Sittie Aina Maruhombsar</h2>
+            <h3>bsit-21020</h3>
+            <p>Limit your Expectations because life is full of Disappointments.</p>
+            <div class="my-social">
+                <a href="#"><i class='bx bxl-facebook'></i></a>
+                <a href="#"><i class='bx bxl-instagram'></i></a>
+                <a href="#"><i class='bx bxl-telegram' ></i></a>
+                <a href="#"><i class='bx bxl-gmail' ></i></a>
+                <a href="#"><i class='bx bxl-youtube' ></i></a>
+            </div>
+        </div>
+        </div>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Tables Link and Images</title>
+</head>
+<body>
+<style>
+table, tr, th, td {
+border: 1px solid black;
+border-collapse: collapse;
+}
+.Profile {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+body {
+    height: 100vh;
+}
+a {
+    text-decoration: none;
+    color: black;
+}
+tr th{
+    background-color: #ff00ff;
+    width: 100%;
+}
+    </style>
+<table cellpadding="10">
+    <tr>
+        <th>Name</th>
+        <th>ID Number</th>
+        <th>Email Address</th>
+        <th>Social</th>
+        <th>Profile</th>
+    </tr>
+
+    <tr>
+    <td>Sittie Aina Maruhombsar                                                                                           </td>
+    <td>#</td>
+    <td>sittiainamaruhombsar@gmail.com</td>
+    <td>
+        <ul>
+             <li>
+                <a href="#">Facebook</a>
+            </li>
+            <li>
+                <a href="#">Instagram</a>
+            </li>
+            <li>
+                <a href="#">Twitter</a>
+            </li>
+        </ul>
+    </td>
+    <td>
+        <img class="Profile" src="portrait.jpg" alt="Profile">
+    </td>
+
+    </tr>
+
+
+</table>
+
+</body>
+</html>
